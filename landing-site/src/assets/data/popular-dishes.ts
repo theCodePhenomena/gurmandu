@@ -48,5 +48,22 @@ export const popularDishes: FeaturedDish[] = [
       slug: 'platouri-gurmandu',
       name: { ro: 'Platouri GurMANDU', en: 'GurMANDU Platters' }
     }
+  },
+  {
+    image: img('steak/rib-eye'),
+    alt: 'Rib Eye (Grass Fed)',
+    weight: '300 g',
+    name: {
+      ro: 'Rib Eye (Grass Fed)',
+      en: 'Rib Eye (Grass Fed)'
+    },
+    description: {
+      ro: 'Rib eye din vită hrănită cu iarbă, atent selecționat și pregătit la grătar pentru o crustă rumenă și un interior fraged și suculent.',
+      en: 'Carefully selected grass-fed beef rib eye, grilled for a beautifully seared crust and a tender, juicy centre.'
+    },
+    category: {
+      slug: 'steak',
+      name: { ro: 'Steak', en: 'Steak' }
+    }
   }
 ]
