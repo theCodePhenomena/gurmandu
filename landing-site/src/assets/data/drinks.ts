@@ -367,19 +367,19 @@ export const drinkCategories: DrinkCategory[] = [
       {
         name: p("Motiv Fetească Regală / Chardonnay (Ceptura)", "Motiv Fetească Regală / Chardonnay (Ceptura)"),
         description: p("Vin alb.", "White wine."),
-        price: 85,
+        price: 95,
         weight: ""
       },
       {
         name: p("Purcari Pinot Grigio", "Purcari Pinot Grigio"),
         description: p("", ""),
-        price: 95,
+        price: 109,
         weight: "750ML"
       },
       {
         name: p("Mysterium (Jidvei)", "Mysterium (Jidvei)"),
         description: p("", ""),
-        price: 115,
+        price: 129,
         weight: "750ML"
       },
       {
@@ -405,12 +405,6 @@ export const drinkCategories: DrinkCategory[] = [
         description: p("Vin alb.", "White wine."),
         price: 179,
         weight: ""
-      },
-      {
-        name: p("Fetească Albă de Tohani", "Fetească Albă de Tohani"),
-        description: p("Vin alb.", "White wine."),
-        price: 179,
-        weight: ""
       }
     ]
   },
@@ -423,19 +417,19 @@ export const drinkCategories: DrinkCategory[] = [
       {
         name: p("Motiv Rosé (Ceptura)", "Motiv Rosé (Ceptura)"),
         description: p("Vin rosé.", "Rosé wine."),
-        price: 85,
+        price: 95,
         weight: ""
       },
       {
         name: p("Purcari Rosé 1827", "Purcari Rosé 1827"),
         description: p("", ""),
-        price: 95,
+        price: 109,
         weight: "750ML"
       },
       {
         name: p("Mysterium Rosé (Jidvei)", "Mysterium Rosé (Jidvei)"),
         description: p("", ""),
-        price: 115,
+        price: 129,
         weight: "750ML"
       },
       {
@@ -461,12 +455,6 @@ export const drinkCategories: DrinkCategory[] = [
         description: p("Vin rosé.", "Rosé wine."),
         price: 179,
         weight: ""
-      },
-      {
-        name: p("Fetească Rosé de Tohani", "Fetească Rosé de Tohani"),
-        description: p("Vin rosé.", "Rosé wine."),
-        price: 179,
-        weight: ""
       }
     ]
   },
@@ -479,13 +467,13 @@ export const drinkCategories: DrinkCategory[] = [
       {
         name: p("Motiv Fetească Neagră / Cabernet Sauvignon (Ceptura)", "Motiv Fetească Neagră / Cabernet Sauvignon (Ceptura)"),
         description: p("Vin roșu.", "Red wine."),
-        price: 85,
+        price: 95,
         weight: ""
       },
       {
         name: p("Purcari Pinot Noir 1827", "Purcari Pinot Noir 1827"),
         description: p("", ""),
-        price: 95,
+        price: 109,
         weight: "750ML"
       },
       {
@@ -507,12 +495,6 @@ export const drinkCategories: DrinkCategory[] = [
         weight: ""
       },
       {
-        name: p("Fetească Neagră de Tohani", "Fetească Neagră de Tohani"),
-        description: p("Vin roșu.", "Red wine."),
-        price: 179,
-        weight: ""
-      },
-      {
         name: p("Gitana Lupi", "Gitana Lupi"),
         description: p("", ""),
         price: 269,
@@ -529,19 +511,19 @@ export const drinkCategories: DrinkCategory[] = [
       {
         name: p("Carafă vin alb", "White wine carafe"),
         description: p("", ""),
-        price: 70,
+        price: 75,
         weight: "1000ML"
       },
       {
         name: p("Carafă vin rose", "Rosé wine carafe"),
         description: p("", ""),
-        price: 70,
+        price: 75,
         weight: "1000ML"
       },
       {
         name: p("Carafă vin roșu", "Red wine carafe"),
         description: p("", ""),
-        price: 70,
+        price: 75,
         weight: "1000ML"
       }
     ]
@@ -605,8 +587,8 @@ export const drinkCategories: DrinkCategory[] = [
       {
         name: p("Prosecco la pahar", "Prosecco by glass"),
         description: p("", ""),
-        price: 24,
-        weight: "150ML"
+        price: 27,
+        weight: "200ML"
       }
     ]
   },
