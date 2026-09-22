@@ -48,22 +48,5 @@ export const popularDishes: FeaturedDish[] = [
       slug: 'platouri-gurmandu',
       name: { ro: 'Platouri GurMANDU', en: 'GurMANDU Platters' }
     }
-  },
-  {
-    image: img('steak/tomahawk'),
-    alt: 'Tomahawk',
-    weight: '1.100 g',
-    name: {
-      ro: 'Tomahawk',
-      en: 'Tomahawk'
-    },
-    description: {
-      ro: 'O bucată impresionantă, maturată cu grijă și gătită la perfecțiune — cu crusta caramelizată pe grătar și inima fragedă, rozalie. Servit pe masă într-o tăcere respectuoasă, e steak-ul gândit pentru două persoane care știu ce vor.',
-      en: 'An impressive cut, carefully aged and cooked to perfection — caramelized crust from the grill, tender pink heart. Brought to the table in respectful silence, this is the steak built for two who know exactly what they want.'
-    },
-    category: {
-      slug: 'steak',
-      name: { ro: 'Steak', en: 'Steak' }
-    }
   }
 ]

@@ -15,20 +15,13 @@ export const menudata = [
   },
   {
     id: 3,
-    img: '/images/hero-section/carousel/tomahawk.webp',
-    imgAlt: 'Tomahawk',
-    userComment: 'Fresh ingredients, three cuisines, one modern table.',
-    userAvatar: '/images/hero-section/avatar-03.webp'
-  },
-  {
-    id: 4,
     img: '/images/hero-section/carousel/supa-fructe-mare.webp',
     imgAlt: 'Supă mix fructe de mare',
     userComment: 'Fusion done with respect for tradition and an eye on the modern plate.',
     userAvatar: '/images/hero-section/avatar-04.webp'
   },
   {
-    id: 5,
+    id: 4,
     img: '/images/hero-section/carousel/platou-creveti-black-tiger.webp',
     imgAlt: 'Platou Creveți Black Tiger',
     userComment: 'Black Tiger shrimp platter, seared in garlic butter and herbs.',
