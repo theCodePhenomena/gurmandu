@@ -29,6 +29,38 @@ const p = (ro: string, en: string): I18nString => ({ ro, en })
 
 export const plateCategories: PlateCategory[] = [
   {
+    id: 28,
+    slug: 'produse-de-sezon',
+    prettyName: p('Produse de sezon', 'Seasonal products'),
+    description: p('Preparate tradiționale, platouri și băuturi de sezon.', 'Traditional dishes, platters and seasonal drinks.'),
+    plates: [
+      { name: p('Pulpe de pui dezosate la grătar cu cartofi prăjiți', 'Grilled boneless chicken thighs with fries'), description: p('', ''), price: 49, weight: '350g' },
+      { name: p('Pulpe de pui dezosate în saramură cu mămăliguță', 'Grilled boneless chicken thighs in traditional brine with polenta'), description: p('', ''), price: 53, weight: '550g' },
+      { name: p('Ceafă de porc afumată ca altădată cu cartofi prăjiți', 'Old-fashioned smoked pork neck with fries'), description: p('', ''), price: 59, weight: '400g' },
+      { name: p('Coaste de porc afumate ca altădată cu sos barbeque și cartofi prăjiți', 'Old-fashioned smoked pork ribs with barbeque sauce and fries'), description: p('', ''), price: 78, weight: '700g' },
+      { name: p('Ciolan de porc afumat cu hrean', 'Smoked pork knuckle with horseradish'), description: p('', ''), price: 78, weight: '650g' },
+      { name: p('Ciolan de porc afumat cu varză călită / iahnie de fasole', 'Smoked pork knuckle with sautéed cabbage or bean stew'), description: p('Ciolan de porc afumat, varză albă, roșii cuburi, ceapă, mărar / fasole roșie, ceapă, morcov, ardei roșu, roșii cuburi, usturoi, mărar.', 'Smoked pork knuckle, cabbage, diced tomatoes, onion, dill / red beans, onion, carrot, red bell pepper, diced tomatoes, garlic, dill.'), price: 85, weight: '950g' },
+      { name: p('Carne afumată și cârnați afumați la garniță ca altădată, cu murături și mămăliguță', 'Traditional smoked pork and smoked sausages in lard with pickles and polenta'), description: p('', ''), price: 78, weight: '650g' },
+      { name: p('Sarmale tradiționale pentru gurmanzi', 'Traditional stuffed cabbage rolls for gourmets'), description: p('Carne tocată de porc, ceapă, orez, roșii cuburi, pastă de tomate, varză murată, mărar, mămăligă, ardei.', 'Ground pork, onion, rice, diced tomatoes, tomato paste, pickled cabbage, dill, polenta, pepper.'), price: 45, weight: '500g' },
+      { name: p('Varză boierească cu cârnați afumați', 'Boyars cabbage with smoked sausages'), description: p('Varză albă, cârnați afumați, roșii cuburi, ceapă, mărar.', 'Cabbage, smoked sausages, diced tomatoes, onion, dill.'), price: 55, weight: '500g' },
+      { name: p('Varză boierească cu mămăliguță și ardei iute', 'Boyars cabbage with polenta and chilli pepper'), description: p('Varză albă, roșii cuburi, ceapă, mărar, mămăligă.', 'Cabbage, diced tomatoes, onion, dill, polenta.'), price: 39, weight: '400g' },
+      { name: p('Iahnie de fasole ca pe vremuri', 'Old-fashioned bean stew'), description: p('Fasole roșie, ceapă, morcov, ardei roșu, sos de roșii, usturoi, mărar.', 'Red beans, onion, carrot, red bell pepper, tomato sauce, garlic, dill.'), price: 39, weight: '350g' },
+      { name: p('Mămăliguță cu brânză și smântână', 'Polenta with salty cheese and sour cream'), description: p('', ''), price: 43, weight: '550g' },
+      { name: p('Ciulama de ciuperci cu mămăliguță', 'Mushroom fricassee with polenta'), description: p('Ciuperci champignon, smântână de gătit, făină, pătrunjel, mămăligă.', 'Mushrooms, cream, flour, parsley, polenta.'), price: 39, weight: '400g' },
+      { name: p('Ciulama de pui cu ciuperci și mămăliguță', 'Chicken fricassee with mushrooms and polenta'), description: p('Piept de pui, ciuperci, smântână de gătit, făină, pătrunjel, mămăligă.', 'Chicken breast, mushrooms, cream, flour, parsley, polenta.'), price: 49, weight: '400g' },
+      { name: p('Platou tradițional rece', 'Romanian traditional platter'), description: p('Șorici, slănină afumată, tobă, babic, cârnați sticks, jumări, cașcaval afumat, telemea de vacă, roșii, castraveți, ceapă roșie.', 'Pork rinds, smoked pork fat, pork head cheese, spicy dry-cured sausage, sausage sticks, greaves, smoked cheese, white cow cheese, tomatoes, cucumbers, red onion.'), price: 149, weight: '1000g' },
+      { name: p('Platou mix', 'Mixed platter'), description: p('Ceafă de porc afumată, pomana porcului, pulpe de pui dezosate, mici, cârnați afumați, cartofi prăjiți cu brânză rasă, mămăliguță, murături asortate, muștar, mujdei de usturoi.', 'Smoked pork neck, traditional pan-fried pork, boneless chicken thighs, grilled minced meat rolls, smoked sausages, fries with grated cheese, polenta, pickles, mustard, garlic sauce.'), price: 159, weight: '1700g' },
+      { name: p('Platou oltenesc', 'Oltenian platter'), description: p('Carne la garniță, frigărui de porc, pulpe de pui dezosate, mici, mămăliguță cu brânză și smântână, cartofi prăjiți cu brânză rasă, murături asortate, muștar, mujdei de usturoi.', 'Pork preserved in lard, pork skewers, boneless chicken thighs, grilled minced meat rolls, polenta with cheese and sour cream, fries with grated cheese, pickles, mustard, garlic sauce.'), price: 175, weight: '1850g' },
+      { name: p('Platou muntenesc', 'Muntenian platter'), description: p('Cocoșel de munte la ceaun, coaste afumate ca altădată, mici, cârnați afumați, cartofi prăjiți cu brânză rasă, mămăliguță cu brânză, murături asortate, sos barbeque, mujdei de usturoi, muștar.', 'Cauldron-fried cockerel, old-fashioned smoked ribs, grilled minced meat rolls, smoked sausages, fries with grated cheese, polenta with cheese, pickles, barbeque sauce, garlic sauce, mustard.'), price: 195, weight: '2250g' },
+      { name: p('Pălinca lui Dracula de prune', "Dracula's plum palinca"), description: p('', ''), price: 29, weight: '50ml' },
+      { name: p('Pălinca lui Dracula de pere', "Dracula's pear palinca"), description: p('', ''), price: 38, weight: '50ml' },
+      { name: p('Pălinca lui Dracula de gutui', "Dracula's quince palinca"), description: p('', ''), price: 38, weight: '50ml' },
+      { name: p('Vișinată de uns pe gât', 'Cherry liqueur to soothe the throat'), description: p('', ''), price: 38, weight: '50ml' },
+      { name: p('Afinată de uns pe gât', 'Blueberry liqueur to soothe the throat'), description: p('', ''), price: 38, weight: '50ml' },
+      { name: p('Vin fiert de încălzit sufletul, cu portocală și scorțișoară', 'Soul-warming mulled wine with orange and cinnamon'), description: p('', ''), price: 27 }
+    ]
+  },
+  {
     id: 1,
     slug: 'mic-dejun',
     prettyName: p('Mic Dejun', 'Breakfast'),
